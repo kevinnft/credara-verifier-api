@@ -2,6 +2,9 @@
 
 Base URL for local development: `http://localhost:4200`.
 
+
+Related configuration: [CORS](./cors.md) · [privacy-safe logging](./privacy-safe-logging.md).
+
 ## GET /health
 
 Returns service health metadata.
